@@ -1,0 +1,19 @@
+{
+  "cutoff_days": -2.0,
+  "requests": 85000,
+  "requests_with_labels": 3323,
+  "eligible_labels": 6518,
+  "retrieved_labels_at_100": 2484,
+  "recall_at_100": 0.45151542934903777,
+  "ndcg_at_10": {
+    "popularity": 0.015551368444273387,
+    "fusion": 0.18532174809820454,
+    "lambdarank": 0.21050408128513218
+  },
+  "ndcg_at_10_all_requests": {
+    "popularity": 0.0006079670275331818,
+    "fusion": 0.007244990222709809,
+    "lambdarank": 0.00822947131894699
+  },
+  "selected": "lambdarank"
+}

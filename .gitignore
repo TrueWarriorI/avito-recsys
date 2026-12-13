@@ -1,0 +1,56 @@
+# Local data and generated experiment artifacts
+/data/
+/_work/
+**/.pending/
+*.zip
+*.7z
+*.tar
+*.tar.gz
+*.parquet
+*.duckdb
+*.duckdb.*
+*.sqlite*
+*.db
+*.npy
+*.npz
+*.pkl
+*.joblib
+
+# Only the final submission files are published
+*.csv
+!/iteration5/answer.csv
+!/iteration5/answer_extra.csv
+
+# Python and local tooling
+/.deps/
+/.venv/
+/venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.log
+*.tmp
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Local configuration and credentials
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.ssh/
+.aws/
+.codex/
+.agents/
+id_ed25519*
+id_rsa*
+id_ecdsa*
+*.pem
+*.key
+*.pfx
+*.p12

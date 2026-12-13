@@ -1,0 +1,1087 @@
+{
+  "settings": {
+    "users_per_fold": 20000,
+    "cutoff_days": [
+      -3,
+      -2,
+      -1
+    ],
+    "variants": [
+      {
+        "name": "session5",
+        "window": 5,
+        "directed": false,
+        "recent": false
+      },
+      {
+        "name": "session10",
+        "window": 10,
+        "directed": false,
+        "recent": false
+      },
+      {
+        "name": "session5_directed",
+        "window": 5,
+        "directed": true,
+        "recent": false
+      },
+      {
+        "name": "session10_directed",
+        "window": 10,
+        "directed": true,
+        "recent": false
+      },
+      {
+        "name": "session5_recent",
+        "window": 5,
+        "directed": false,
+        "recent": true
+      },
+      {
+        "name": "session10_recent",
+        "window": 10,
+        "directed": false,
+        "recent": true
+      },
+      {
+        "name": "session5_directed_recent",
+        "window": 5,
+        "directed": true,
+        "recent": true
+      },
+      {
+        "name": "session10_directed_recent",
+        "window": 10,
+        "directed": true,
+        "recent": true
+      }
+    ],
+    "session_gap_minutes": 30,
+    "directed_weight": 2.0,
+    "recent_seed_weights": [
+      0.75,
+      0.6,
+      0.45
+    ]
+  },
+  "folds": [
+    {
+      "cutoff_days": -3,
+      "session_edges_seconds": 98.5,
+      "variants": {
+        "baseline": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.48513371467683575,
+          "recall_before_top_100": 0.5361032683093773,
+          "oracle_ndcg_at_10": 0.5049509848644275,
+          "fusion_ndcg_at_10": 0.18873451995495574,
+          "fixed_lambdarank_ndcg_at_10": 0.20802945239606513,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 827,
+              "before_top_100": 2253,
+              "at_100": 2144,
+              "micro_recall_before_top_100": 0.9518377693282636,
+              "micro_recall_at_100": 0.9057879171947613
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 413,
+              "before_top_100": 789,
+              "at_100": 561,
+              "micro_recall_before_top_100": 0.18595333490454866,
+              "micro_recall_at_100": 0.13221777044543956
+            }
+          },
+          "measurement_seconds": 5.8
+        },
+        "session5": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.48459755223102247,
+          "recall_before_top_100": 0.5359304211075259,
+          "oracle_ndcg_at_10": 0.5047169749285827,
+          "fusion_ndcg_at_10": 0.18863852885771923,
+          "fixed_lambdarank_ndcg_at_10": 0.20739525834997719,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 880,
+              "before_top_100": 2253,
+              "at_100": 2142,
+              "micro_recall_before_top_100": 0.9518377693282636,
+              "micro_recall_at_100": 0.9049429657794676
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 421,
+              "before_top_100": 794,
+              "at_100": 563,
+              "micro_recall_before_top_100": 0.18713174640584493,
+              "micro_recall_at_100": 0.13268913504595806
+            }
+          },
+          "measurement_seconds": 6.0,
+          "build_neighbors_seconds": 3.5
+        },
+        "session5_recent": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.4989793153743359,
+          "recall_before_top_100": 0.5669424888367394,
+          "oracle_ndcg_at_10": 0.5199197761532086,
+          "fusion_ndcg_at_10": 0.18965594498945304,
+          "fixed_lambdarank_ndcg_at_10": 0.2099180421249583,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 1315,
+              "before_top_100": 2253,
+              "at_100": 2143,
+              "micro_recall_before_top_100": 0.9518377693282636,
+              "micro_recall_at_100": 0.9053654414871145
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 774,
+              "before_top_100": 1030,
+              "at_100": 687,
+              "micro_recall_before_top_100": 0.24275276926702805,
+              "micro_recall_at_100": 0.16191374027810512
+            }
+          },
+          "measurement_seconds": 5.7,
+          "build_neighbors_seconds": 3.9
+        },
+        "session10": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.4848556517062677,
+          "recall_before_top_100": 0.538903555946677,
+          "oracle_ndcg_at_10": 0.505023513229546,
+          "fusion_ndcg_at_10": 0.19000282276593808,
+          "fixed_lambdarank_ndcg_at_10": 0.20714344387617845,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 1083,
+              "before_top_100": 2253,
+              "at_100": 2144,
+              "micro_recall_before_top_100": 0.9518377693282636,
+              "micro_recall_at_100": 0.9057879171947613
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 457,
+              "before_top_100": 826,
+              "at_100": 564,
+              "micro_recall_before_top_100": 0.19467358001414095,
+              "micro_recall_at_100": 0.1329248173462173
+            }
+          },
+          "measurement_seconds": 6.1,
+          "build_neighbors_seconds": 3.5
+        },
+        "session10_recent": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.4961202576513152,
+          "recall_before_top_100": 0.5641272285779472,
+          "oracle_ndcg_at_10": 0.5167265710379984,
+          "fusion_ndcg_at_10": 0.19012371831324731,
+          "fixed_lambdarank_ndcg_at_10": 0.21092897195354754,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 1417,
+              "before_top_100": 2252,
+              "at_100": 2142,
+              "micro_recall_before_top_100": 0.9514152936206168,
+              "micro_recall_at_100": 0.9049429657794676
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 756,
+              "before_top_100": 1016,
+              "at_100": 670,
+              "micro_recall_before_top_100": 0.23945321706339853,
+              "micro_recall_at_100": 0.15790714117369786
+            }
+          },
+          "measurement_seconds": 6.0,
+          "build_neighbors_seconds": 3.9
+        },
+        "session5_directed": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.48493978357941403,
+          "recall_before_top_100": 0.536347515563378,
+          "oracle_ndcg_at_10": 0.5050919579235884,
+          "fusion_ndcg_at_10": 0.18872914157456158,
+          "fixed_lambdarank_ndcg_at_10": 0.20730409631337285,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 881,
+              "before_top_100": 2253,
+              "at_100": 2142,
+              "micro_recall_before_top_100": 0.9518377693282636,
+              "micro_recall_at_100": 0.9049429657794676
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 426,
+              "before_top_100": 798,
+              "at_100": 566,
+              "micro_recall_before_top_100": 0.18807447560688192,
+              "micro_recall_at_100": 0.1333961819467358
+            }
+          },
+          "measurement_seconds": 6.1,
+          "build_neighbors_seconds": 3.2
+        },
+        "session5_directed_recent": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.4980502998598481,
+          "recall_before_top_100": 0.5669938235389981,
+          "oracle_ndcg_at_10": 0.5190162954748133,
+          "fusion_ndcg_at_10": 0.18963986618119608,
+          "fixed_lambdarank_ndcg_at_10": 0.21080827733536175,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 1313,
+              "before_top_100": 2253,
+              "at_100": 2143,
+              "micro_recall_before_top_100": 0.9518377693282636,
+              "micro_recall_at_100": 0.9053654414871145
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 772,
+              "before_top_100": 1030,
+              "at_100": 683,
+              "micro_recall_before_top_100": 0.24275276926702805,
+              "micro_recall_at_100": 0.1609710110770681
+            }
+          },
+          "measurement_seconds": 6.0,
+          "build_neighbors_seconds": 3.6
+        },
+        "session10_directed": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.48472731495062094,
+          "recall_before_top_100": 0.5393741240507155,
+          "oracle_ndcg_at_10": 0.5049144885608546,
+          "fusion_ndcg_at_10": 0.19056348607400725,
+          "fixed_lambdarank_ndcg_at_10": 0.20711709254931146,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 1084,
+              "before_top_100": 2253,
+              "at_100": 2144,
+              "micro_recall_before_top_100": 0.9518377693282636,
+              "micro_recall_at_100": 0.9057879171947613
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 461,
+              "before_top_100": 829,
+              "at_100": 562,
+              "micro_recall_before_top_100": 0.1953806269149187,
+              "micro_recall_at_100": 0.1324534527456988
+            }
+          },
+          "measurement_seconds": 6.4,
+          "build_neighbors_seconds": 3.9
+        },
+        "session10_directed_recent": {
+          "requests": 94351,
+          "requests_with_labels": 3896,
+          "recall_at_100": 0.49298884081353284,
+          "recall_before_top_100": 0.5644694599263388,
+          "oracle_ndcg_at_10": 0.5143461977339197,
+          "fusion_ndcg_at_10": 0.19044584128170433,
+          "fixed_lambdarank_ndcg_at_10": 0.212041574661915,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2367,
+              "graph": 1415,
+              "before_top_100": 2252,
+              "at_100": 2142,
+              "micro_recall_before_top_100": 0.9514152936206168,
+              "micro_recall_at_100": 0.9049429657794676
+            },
+            "unviewed": {
+              "labels": 4243,
+              "graph": 753,
+              "before_top_100": 1017,
+              "at_100": 649,
+              "micro_recall_before_top_100": 0.23968889936365778,
+              "micro_recall_at_100": 0.1529578128682536
+            }
+          },
+          "measurement_seconds": 5.6,
+          "build_neighbors_seconds": 4.4
+        }
+      }
+    },
+    {
+      "cutoff_days": -2,
+      "session_edges_seconds": 112.0,
+      "variants": {
+        "baseline": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5135224715512082,
+          "recall_before_top_100": 0.5514742236448145,
+          "oracle_ndcg_at_10": 0.5448726997573843,
+          "fusion_ndcg_at_10": 0.19931616019864487,
+          "fixed_lambdarank_ndcg_at_10": 0.24427569255367623,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1093,
+              "before_top_100": 2831,
+              "at_100": 2818,
+              "micro_recall_before_top_100": 0.9490445859872612,
+              "micro_recall_at_100": 0.9446865571572243
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 479,
+              "before_top_100": 876,
+              "at_100": 634,
+              "micro_recall_before_top_100": 0.1650339110776187,
+              "micro_recall_at_100": 0.11944235116804823
+            }
+          },
+          "measurement_seconds": 6.6
+        },
+        "session5": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5122794110255507,
+          "recall_before_top_100": 0.5526863828716995,
+          "oracle_ndcg_at_10": 0.5435028391722025,
+          "fusion_ndcg_at_10": 0.19606812889525874,
+          "fixed_lambdarank_ndcg_at_10": 0.2433584586735877,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1153,
+              "before_top_100": 2833,
+              "at_100": 2818,
+              "micro_recall_before_top_100": 0.9497150519611129,
+              "micro_recall_at_100": 0.9446865571572243
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 493,
+              "before_top_100": 895,
+              "at_100": 642,
+              "micro_recall_before_top_100": 0.16861341371514696,
+              "micro_recall_at_100": 0.12094951017332328
+            }
+          },
+          "measurement_seconds": 6.1,
+          "build_neighbors_seconds": 3.4
+        },
+        "session5_recent": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5433258190492878,
+          "recall_before_top_100": 0.5992847641484631,
+          "oracle_ndcg_at_10": 0.5752151533624724,
+          "fusion_ndcg_at_10": 0.1924331048690321,
+          "fixed_lambdarank_ndcg_at_10": 0.24036514422148147,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1736,
+              "before_top_100": 2846,
+              "at_100": 2817,
+              "micro_recall_before_top_100": 0.9540730807911498,
+              "micro_recall_at_100": 0.9443513241702983
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 956,
+              "before_top_100": 1262,
+              "at_100": 788,
+              "micro_recall_before_top_100": 0.23775433308214017,
+              "micro_recall_at_100": 0.14845516201959308
+            }
+          },
+          "measurement_seconds": 5.7,
+          "build_neighbors_seconds": 3.8
+        },
+        "session10": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5119702770307674,
+          "recall_before_top_100": 0.5535423153800471,
+          "oracle_ndcg_at_10": 0.5431035592048267,
+          "fusion_ndcg_at_10": 0.19622948060588827,
+          "fixed_lambdarank_ndcg_at_10": 0.24193470234652634,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1403,
+              "before_top_100": 2834,
+              "at_100": 2819,
+              "micro_recall_before_top_100": 0.9500502849480389,
+              "micro_recall_at_100": 0.9450217901441502
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 529,
+              "before_top_100": 927,
+              "at_100": 643,
+              "micro_recall_before_top_100": 0.17464204973624717,
+              "micro_recall_at_100": 0.12113790504898267
+            }
+          },
+          "measurement_seconds": 6.0,
+          "build_neighbors_seconds": 3.4
+        },
+        "session10_recent": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5440142767418142,
+          "recall_before_top_100": 0.6019547231165402,
+          "oracle_ndcg_at_10": 0.5756825481803598,
+          "fusion_ndcg_at_10": 0.1946023226985352,
+          "fixed_lambdarank_ndcg_at_10": 0.23902079659038714,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1848,
+              "before_top_100": 2845,
+              "at_100": 2817,
+              "micro_recall_before_top_100": 0.9537378478042239,
+              "micro_recall_at_100": 0.9443513241702983
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 1004,
+              "before_top_100": 1312,
+              "at_100": 806,
+              "micro_recall_before_top_100": 0.24717407686510928,
+              "micro_recall_at_100": 0.15184626978146196
+            }
+          },
+          "measurement_seconds": 5.7,
+          "build_neighbors_seconds": 3.9
+        },
+        "session5_directed": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5125367417341108,
+          "recall_before_top_100": 0.5527754251452864,
+          "oracle_ndcg_at_10": 0.5437416066270427,
+          "fusion_ndcg_at_10": 0.1962578542873985,
+          "fixed_lambdarank_ndcg_at_10": 0.24341669445271277,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1147,
+              "before_top_100": 2833,
+              "at_100": 2818,
+              "micro_recall_before_top_100": 0.9497150519611129,
+              "micro_recall_at_100": 0.9446865571572243
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 494,
+              "before_top_100": 896,
+              "at_100": 645,
+              "micro_recall_before_top_100": 0.16880180859080632,
+              "micro_recall_at_100": 0.12151469480030143
+            }
+          },
+          "measurement_seconds": 5.9,
+          "build_neighbors_seconds": 3.0
+        },
+        "session5_directed_recent": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5441991351414636,
+          "recall_before_top_100": 0.5989733355068534,
+          "oracle_ndcg_at_10": 0.5760731261872316,
+          "fusion_ndcg_at_10": 0.19199257761925959,
+          "fixed_lambdarank_ndcg_at_10": 0.239965410842265,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1737,
+              "before_top_100": 2846,
+              "at_100": 2817,
+              "micro_recall_before_top_100": 0.9540730807911498,
+              "micro_recall_at_100": 0.9443513241702983
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 964,
+              "before_top_100": 1272,
+              "at_100": 799,
+              "micro_recall_before_top_100": 0.23963828183873398,
+              "micro_recall_at_100": 0.15052750565184628
+            }
+          },
+          "measurement_seconds": 5.7,
+          "build_neighbors_seconds": 3.4
+        },
+        "session10_directed": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5121349686842457,
+          "recall_before_top_100": 0.554296616019514,
+          "oracle_ndcg_at_10": 0.5432325635021334,
+          "fusion_ndcg_at_10": 0.19590509907464465,
+          "fixed_lambdarank_ndcg_at_10": 0.24201359225530344,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1400,
+              "before_top_100": 2834,
+              "at_100": 2819,
+              "micro_recall_before_top_100": 0.9500502849480389,
+              "micro_recall_at_100": 0.9450217901441502
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 535,
+              "before_top_100": 931,
+              "at_100": 644,
+              "micro_recall_before_top_100": 0.17539562923888471,
+              "micro_recall_at_100": 0.12132629992464206
+            }
+          },
+          "measurement_seconds": 6.0,
+          "build_neighbors_seconds": 3.5
+        },
+        "session10_directed_recent": {
+          "requests": 96031,
+          "requests_with_labels": 3701,
+          "recall_at_100": 0.5455589043199462,
+          "recall_before_top_100": 0.6023793187856643,
+          "oracle_ndcg_at_10": 0.5771995977265325,
+          "fusion_ndcg_at_10": 0.19443124300836198,
+          "fixed_lambdarank_ndcg_at_10": 0.23898867912168612,
+          "target_pairs": {
+            "viewed": {
+              "labels": 2983,
+              "graph": 1847,
+              "before_top_100": 2845,
+              "at_100": 2817,
+              "micro_recall_before_top_100": 0.9537378478042239,
+              "micro_recall_at_100": 0.9443513241702983
+            },
+            "unviewed": {
+              "labels": 5308,
+              "graph": 1018,
+              "before_top_100": 1328,
+              "at_100": 808,
+              "micro_recall_before_top_100": 0.25018839487565936,
+              "micro_recall_at_100": 0.1522230595327807
+            }
+          },
+          "measurement_seconds": 5.8,
+          "build_neighbors_seconds": 4.0
+        }
+      }
+    },
+    {
+      "cutoff_days": -1,
+      "session_edges_seconds": 63.2,
+      "variants": {
+        "baseline": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.5046264778742959,
+          "recall_before_top_100": 0.5408757225282286,
+          "oracle_ndcg_at_10": 0.5376718849670333,
+          "fusion_ndcg_at_10": 0.21891808371050306,
+          "fixed_lambdarank_ndcg_at_10": 0.2686516178487901,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 1098,
+              "before_top_100": 3280,
+              "at_100": 3129,
+              "micro_recall_before_top_100": 0.9427996550732969,
+              "micro_recall_at_100": 0.8993963782696177
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 390,
+              "before_top_100": 695,
+              "at_100": 478,
+              "micro_recall_before_top_100": 0.11157489163589661,
+              "micro_recall_at_100": 0.07673783913950875
+            }
+          },
+          "measurement_seconds": 3.6
+        },
+        "session5": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.5032606905348904,
+          "recall_before_top_100": 0.5419007408112473,
+          "oracle_ndcg_at_10": 0.5364209421222318,
+          "fusion_ndcg_at_10": 0.21669869897931485,
+          "fixed_lambdarank_ndcg_at_10": 0.268666297444052,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 1170,
+              "before_top_100": 3278,
+              "at_100": 3132,
+              "micro_recall_before_top_100": 0.9422247772348376,
+              "micro_recall_at_100": 0.9002586950273067
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 400,
+              "before_top_100": 712,
+              "at_100": 481,
+              "micro_recall_before_top_100": 0.11430406164713437,
+              "micro_recall_at_100": 0.077219457376786
+            }
+          },
+          "measurement_seconds": 4.2,
+          "build_neighbors_seconds": 2.5
+        },
+        "session5_recent": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.5290384153923892,
+          "recall_before_top_100": 0.5765301685846845,
+          "oracle_ndcg_at_10": 0.5625596505728842,
+          "fusion_ndcg_at_10": 0.21351418989273302,
+          "fixed_lambdarank_ndcg_at_10": 0.2688138436958061,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 1871,
+              "before_top_100": 3275,
+              "at_100": 3136,
+              "micro_recall_before_top_100": 0.9413624604771486,
+              "micro_recall_at_100": 0.9014084507042254
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 757,
+              "before_top_100": 1021,
+              "at_100": 646,
+              "micro_recall_before_top_100": 0.1639107400866913,
+              "micro_recall_at_100": 0.10370846042703484
+            }
+          },
+          "measurement_seconds": 3.9,
+          "build_neighbors_seconds": 3.3
+        },
+        "session10": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.5038573356541486,
+          "recall_before_top_100": 0.5448665326966371,
+          "oracle_ndcg_at_10": 0.5369754252937402,
+          "fusion_ndcg_at_10": 0.21890778069689812,
+          "fixed_lambdarank_ndcg_at_10": 0.26796163729548655,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 1455,
+              "before_top_100": 3276,
+              "at_100": 3131,
+              "micro_recall_before_top_100": 0.9416498993963782,
+              "micro_recall_at_100": 0.899971256108077
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 432,
+              "before_top_100": 738,
+              "at_100": 485,
+              "micro_recall_before_top_100": 0.11847808637020389,
+              "micro_recall_at_100": 0.077861615026489
+            }
+          },
+          "measurement_seconds": 5.1,
+          "build_neighbors_seconds": 9.3
+        },
+        "session10_recent": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.5323328226880527,
+          "recall_before_top_100": 0.5793342003584003,
+          "oracle_ndcg_at_10": 0.5659514611227193,
+          "fusion_ndcg_at_10": 0.21404980753608294,
+          "fixed_lambdarank_ndcg_at_10": 0.26699182816574635,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 2171,
+              "before_top_100": 3273,
+              "at_100": 3153,
+              "micro_recall_before_top_100": 0.9407875826386892,
+              "micro_recall_at_100": 0.9062949123311297
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 741,
+              "before_top_100": 1004,
+              "at_100": 633,
+              "micro_recall_before_top_100": 0.16118157007545353,
+              "micro_recall_at_100": 0.10162144806550008
+            }
+          },
+          "measurement_seconds": 4.0,
+          "build_neighbors_seconds": 9.700000000000001
+        },
+        "session5_directed": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.5032690657442707,
+          "recall_before_top_100": 0.5419509920675286,
+          "oracle_ndcg_at_10": 0.5363974663005389,
+          "fusion_ndcg_at_10": 0.2170335309971386,
+          "fixed_lambdarank_ndcg_at_10": 0.2686572290385284,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 1169,
+              "before_top_100": 3278,
+              "at_100": 3132,
+              "micro_recall_before_top_100": 0.9422247772348376,
+              "micro_recall_at_100": 0.9002586950273067
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 401,
+              "before_top_100": 713,
+              "at_100": 483,
+              "micro_recall_before_top_100": 0.11446460105956012,
+              "micro_recall_at_100": 0.0775405362016375
+            }
+          },
+          "measurement_seconds": 3.8,
+          "build_neighbors_seconds": 2.2
+        },
+        "session5_directed_recent": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.529250310908933,
+          "recall_before_top_100": 0.5773028527681727,
+          "oracle_ndcg_at_10": 0.5627447143594234,
+          "fusion_ndcg_at_10": 0.2135800144688248,
+          "fixed_lambdarank_ndcg_at_10": 0.2684910378357738,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 1867,
+              "before_top_100": 3275,
+              "at_100": 3136,
+              "micro_recall_before_top_100": 0.9413624604771486,
+              "micro_recall_at_100": 0.9014084507042254
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 772,
+              "before_top_100": 1035,
+              "at_100": 657,
+              "micro_recall_before_top_100": 0.16615829186065179,
+              "micro_recall_at_100": 0.10547439396371809
+            }
+          },
+          "measurement_seconds": 3.5,
+          "build_neighbors_seconds": 2.5
+        },
+        "session10_directed": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.5036831376438954,
+          "recall_before_top_100": 0.5446655276715116,
+          "oracle_ndcg_at_10": 0.5367991727456701,
+          "fusion_ndcg_at_10": 0.21967754098357006,
+          "fixed_lambdarank_ndcg_at_10": 0.2686573872875156,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 1453,
+              "before_top_100": 3276,
+              "at_100": 3130,
+              "micro_recall_before_top_100": 0.9416498993963782,
+              "micro_recall_at_100": 0.8996838171888474
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 430,
+              "before_top_100": 738,
+              "at_100": 486,
+              "micro_recall_before_top_100": 0.11847808637020389,
+              "micro_recall_at_100": 0.07802215443891475
+            }
+          },
+          "measurement_seconds": 3.7,
+          "build_neighbors_seconds": 2.1
+        },
+        "session10_directed_recent": {
+          "requests": 90598,
+          "requests_with_labels": 3980,
+          "recall_at_100": 0.5313495583253914,
+          "recall_before_top_100": 0.580414439215021,
+          "oracle_ndcg_at_10": 0.5649021210547791,
+          "fusion_ndcg_at_10": 0.21475378906729792,
+          "fixed_lambdarank_ndcg_at_10": 0.2672737882323818,
+          "target_pairs": {
+            "viewed": {
+              "labels": 3479,
+              "graph": 2164,
+              "before_top_100": 3273,
+              "at_100": 3153,
+              "micro_recall_before_top_100": 0.9407875826386892,
+              "micro_recall_at_100": 0.9062949123311297
+            },
+            "unviewed": {
+              "labels": 6229,
+              "graph": 770,
+              "before_top_100": 1041,
+              "at_100": 632,
+              "micro_recall_before_top_100": 0.1671215283352063,
+              "micro_recall_at_100": 0.10146090865307433
+            }
+          },
+          "measurement_seconds": 3.9,
+          "build_neighbors_seconds": 2.4
+        }
+      }
+    }
+  ],
+  "aggregate": {
+    "baseline": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 3018,
+          "before_top_100": 8364,
+          "at_100": 8091,
+          "micro_recall_before_top_100": 0.9473326537546721,
+          "micro_recall_at_100": 0.9164118246687054
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 1282,
+          "before_top_100": 2360,
+          "at_100": 1673,
+          "micro_recall_before_top_100": 0.14955640050697086,
+          "micro_recall_at_100": 0.10602027883396704
+        }
+      },
+      "folds_beating_baseline": 0,
+      "recall_at_100": 0.5010942213674466,
+      "oracle_ndcg_at_10": 0.5291651898629484,
+      "fixed_lambdarank_ndcg_at_10": 0.24031892093284382
+    },
+    "session5": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 3203,
+          "before_top_100": 8364,
+          "at_100": 8092,
+          "micro_recall_before_top_100": 0.9473326537546721,
+          "micro_recall_at_100": 0.9165250877789104
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 1314,
+          "before_top_100": 2401,
+          "at_100": 1686,
+          "micro_recall_before_top_100": 0.15215462610899874,
+          "micro_recall_at_100": 0.10684410646387833
+        }
+      },
+      "folds_beating_baseline": 3,
+      "recall_at_100": 0.5000458845971546,
+      "oracle_ndcg_at_10": 0.5282135854076723,
+      "fixed_lambdarank_ndcg_at_10": 0.23980667148920565
+    },
+    "session10": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 3941,
+          "before_top_100": 8363,
+          "at_100": 8094,
+          "micro_recall_before_top_100": 0.9472193906444671,
+          "micro_recall_at_100": 0.9167516139993204
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 1418,
+          "before_top_100": 2491,
+          "at_100": 1692,
+          "micro_recall_before_top_100": 0.15785804816223067,
+          "micro_recall_at_100": 0.10722433460076046
+        }
+      },
+      "folds_beating_baseline": 3,
+      "recall_at_100": 0.5002277547970612,
+      "oracle_ndcg_at_10": 0.5283674992427043,
+      "fixed_lambdarank_ndcg_at_10": 0.23901326117273047
+    },
+    "session5_directed": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 3197,
+          "before_top_100": 8364,
+          "at_100": 8092,
+          "micro_recall_before_top_100": 0.9473326537546721,
+          "micro_recall_at_100": 0.9165250877789104
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 1321,
+          "before_top_100": 2407,
+          "at_100": 1694,
+          "micro_recall_before_top_100": 0.15253485424588087,
+          "micro_recall_at_100": 0.1073510773130545
+        }
+      },
+      "folds_beating_baseline": 3,
+      "recall_at_100": 0.5002485303525984,
+      "oracle_ndcg_at_10": 0.5284103436170567,
+      "fixed_lambdarank_ndcg_at_10": 0.23979267326820466
+    },
+    "session10_directed": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 3937,
+          "before_top_100": 8363,
+          "at_100": 8093,
+          "micro_recall_before_top_100": 0.9472193906444671,
+          "micro_recall_at_100": 0.9166383508891154
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 1426,
+          "before_top_100": 2498,
+          "at_100": 1692,
+          "micro_recall_before_top_100": 0.15830164765525984,
+          "micro_recall_at_100": 0.10722433460076046
+        }
+      },
+      "folds_beating_baseline": 3,
+      "recall_at_100": 0.5001818070929206,
+      "oracle_ndcg_at_10": 0.5283154082695528,
+      "fixed_lambdarank_ndcg_at_10": 0.23926269069737685
+    },
+    "session5_recent": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 4922,
+          "before_top_100": 8374,
+          "at_100": 8096,
+          "micro_recall_before_top_100": 0.9484652848567222,
+          "micro_recall_at_100": 0.9169781402197305
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 2487,
+          "before_top_100": 3313,
+          "at_100": 2121,
+          "micro_recall_before_top_100": 0.20994930291508238,
+          "micro_recall_at_100": 0.1344106463878327
+        }
+      },
+      "folds_beating_baseline": 3,
+      "recall_at_100": 0.5237811832720043,
+      "oracle_ndcg_at_10": 0.5525648600295218,
+      "fixed_lambdarank_ndcg_at_10": 0.23969901001408198
+    },
+    "session10_recent": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 5436,
+          "before_top_100": 8370,
+          "at_100": 8112,
+          "micro_recall_before_top_100": 0.9480122324159022,
+          "micro_recall_at_100": 0.9187903499830106
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 2501,
+          "before_top_100": 3332,
+          "at_100": 2109,
+          "micro_recall_before_top_100": 0.2111533586818758,
+          "micro_recall_at_100": 0.13365019011406845
+        }
+      },
+      "folds_beating_baseline": 3,
+      "recall_at_100": 0.5241557856937273,
+      "oracle_ndcg_at_10": 0.5527868601136925,
+      "fixed_lambdarank_ndcg_at_10": 0.23898053223656035
+    },
+    "session5_directed_recent": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 4917,
+          "before_top_100": 8374,
+          "at_100": 8096,
+          "micro_recall_before_top_100": 0.9484652848567222,
+          "micro_recall_at_100": 0.9169781402197305
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 2508,
+          "before_top_100": 3337,
+          "at_100": 2139,
+          "micro_recall_before_top_100": 0.2114702154626109,
+          "micro_recall_at_100": 0.13555133079847909
+        }
+      },
+      "folds_beating_baseline": 3,
+      "recall_at_100": 0.5238332486367482,
+      "oracle_ndcg_at_10": 0.5526113786738228,
+      "fixed_lambdarank_ndcg_at_10": 0.23975490867113355
+    },
+    "session10_directed_recent": {
+      "target_pairs": {
+        "viewed": {
+          "labels": 8829,
+          "graph": 5426,
+          "before_top_100": 8370,
+          "at_100": 8112,
+          "micro_recall_before_top_100": 0.9480122324159022,
+          "micro_recall_at_100": 0.9187903499830106
+        },
+        "unviewed": {
+          "labels": 15780,
+          "graph": 2541,
+          "before_top_100": 3386,
+          "at_100": 2089,
+          "micro_recall_before_top_100": 0.21457541191381496,
+          "micro_recall_at_100": 0.132382762991128
+        }
+      },
+      "folds_beating_baseline": 3,
+      "recall_at_100": 0.5232991011529569,
+      "oracle_ndcg_at_10": 0.5521493055050771,
+      "fixed_lambdarank_ndcg_at_10": 0.23943468067199433
+    }
+  },
+  "best_by_unviewed_recall": "session5_directed_recent",
+  "selected": "session5_directed_recent"
+}

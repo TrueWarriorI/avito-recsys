@@ -1,0 +1,96 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "i2i experiment events, version 1",
+  "type": "object",
+  "required": ["schema_version", "event_type", "event_id", "event_time", "user_key", "payload"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "event_id": {"$ref": "#/$defs/key"},
+    "event_time": {"type": "string", "format": "date-time"},
+    "user_key": {"$ref": "#/$defs/key"}
+  },
+  "oneOf": [
+    {"properties": {"event_type": {"const": "assignment"}, "payload": {"$ref": "#/$defs/assignment"}}},
+    {"properties": {"event_type": {"const": "recommendation_response"}, "payload": {"$ref": "#/$defs/response"}}},
+    {"properties": {"event_type": {"const": "impression"}, "payload": {"$ref": "#/$defs/impression"}}},
+    {"properties": {"event_type": {"const": "click"}, "payload": {"$ref": "#/$defs/click"}}},
+    {"properties": {"event_type": {"const": "first_contact"}, "payload": {"$ref": "#/$defs/contact"}}}
+  ],
+  "unevaluatedProperties": false,
+  "$defs": {
+    "key": {"type": "string", "minLength": 1, "maxLength": 200},
+    "variant": {"enum": ["control", "treatment"]},
+    "item": {"type": "integer"},
+    "assignment": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["experiment_id", "assignment_id", "variant", "allocation_version", "request_id", "anchor_item_id", "microcat_id", "region_id"],
+      "properties": {
+        "experiment_id": {"$ref": "#/$defs/key"},
+        "assignment_id": {"$ref": "#/$defs/key"},
+        "variant": {"$ref": "#/$defs/variant"},
+        "allocation_version": {"$ref": "#/$defs/key"},
+        "request_id": {"$ref": "#/$defs/key"},
+        "anchor_item_id": {"$ref": "#/$defs/item"},
+        "microcat_id": {"type": "integer"},
+        "region_id": {"type": "integer"}
+      }
+    },
+    "response": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["experiment_id", "assignment_id", "variant", "request_id", "anchor_item_id", "microcat_id", "region_id", "status", "served_policy", "model_version", "feature_snapshot", "fallback_reason", "latency_ms", "item_ids"],
+      "properties": {
+        "experiment_id": {"$ref": "#/$defs/key"},
+        "assignment_id": {"$ref": "#/$defs/key"},
+        "variant": {"$ref": "#/$defs/variant"},
+        "request_id": {"$ref": "#/$defs/key"},
+        "anchor_item_id": {"$ref": "#/$defs/item"},
+        "microcat_id": {"type": "integer"},
+        "region_id": {"type": "integer"},
+        "status": {"enum": ["ok", "empty", "timeout", "error"]},
+        "served_policy": {"type": ["string", "null"], "minLength": 1},
+        "model_version": {"type": ["string", "null"], "minLength": 1},
+        "feature_snapshot": {"type": ["string", "null"], "minLength": 1},
+        "fallback_reason": {"type": ["string", "null"], "minLength": 1},
+        "latency_ms": {"type": "number", "minimum": 0},
+        "item_ids": {"type": "array", "items": {"$ref": "#/$defs/item"}, "maxItems": 10, "uniqueItems": true}
+      },
+      "if": {"properties": {"status": {"const": "ok"}}},
+      "then": {"properties": {"item_ids": {"minItems": 1}, "served_policy": {"type": "string"}, "feature_snapshot": {"type": "string"}}},
+      "else": {"properties": {"item_ids": {"maxItems": 0}}}
+    },
+    "impression": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["request_id", "impression_id", "item_id", "position"],
+      "properties": {
+        "request_id": {"$ref": "#/$defs/key"},
+        "impression_id": {"$ref": "#/$defs/key"},
+        "item_id": {"$ref": "#/$defs/item"},
+        "position": {"type": "integer", "minimum": 1, "maximum": 10}
+      }
+    },
+    "click": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["impression_id", "item_id"],
+      "properties": {
+        "impression_id": {"$ref": "#/$defs/key"},
+        "item_id": {"$ref": "#/$defs/item"}
+      }
+    },
+    "contact": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["item_id", "microcat_id", "region_id", "channel"],
+      "properties": {
+        "item_id": {"$ref": "#/$defs/item"},
+        "microcat_id": {"type": "integer"},
+        "region_id": {"type": ["integer", "null"]},
+        "channel": {"enum": ["i2i", "search", "other", "unknown"]},
+        "impression_id": {"$ref": "#/$defs/key"}
+      }
+    }
+  }
+}

@@ -1,0 +1,768 @@
+{
+  "train_cutoff_days": [
+    -7,
+    -4
+  ],
+  "max_users_per_cutoff": 20000,
+  "test_cohort": {
+    "requests": 31038,
+    "users": 11397,
+    "requests_per_user": 2.7233482495393524,
+    "requests_per_user_p10_p50_p90": [
+      1,
+      1,
+      6
+    ],
+    "median_anchor_age_hours": 2.6927777777777777,
+    "requests_without_region": 0,
+    "view_pairs_in_anchor_window": 53222,
+    "view_pairs_in_requests": 31038,
+    "active_view_pairs_outside_requests": 22043
+  },
+  "folds": [
+    {
+      "cutoff_days": -3,
+      "runtime_seconds": 201.7,
+      "cohort": {
+        "requests": 94351,
+        "users": 20000,
+        "requests_per_user": 4.71755,
+        "requests_per_user_p10_p50_p90": [
+          1,
+          2,
+          10
+        ],
+        "median_anchor_age_hours": 2.8633333333333333,
+        "requests_without_region": 1360
+      },
+      "metrics": {
+        "requests": 94351,
+        "requests_with_labels": 3896,
+        "eligible_labels": 6610,
+        "retrieved_labels_at_100": 2705,
+        "recall_at_100": 0.48513371467683575,
+        "recall_before_top_100": 0.5361032683093773,
+        "ndcg_at_10": {
+          "popularity": 0.020550078581695757,
+          "fusion": 0.18873451995495574,
+          "lambdarank": 0.20802945239606513
+        },
+        "ndcg_at_10_all_requests": {
+          "popularity": 0.0008485665881049132,
+          "fusion": 0.007793342834145981,
+          "lambdarank": 0.008590081149485111
+        },
+        "oracle_ndcg_at_10": 0.5049509848644275,
+        "retrieval_gap": 0.4950490151355724,
+        "ranking_gap": 0.29692153246836245
+      },
+      "slices": {
+        "user_history_items": {
+          "0_to_5": {
+            "requests": 3724,
+            "requests_with_labels": 22,
+            "eligible_labels": 29,
+            "retrieved_labels_at_100": 15,
+            "recall_at_100": 0.5833333333333334,
+            "recall_before_top_100": 0.6287878787878788,
+            "ndcg_at_10": {
+              "popularity": 0.05027096203434491,
+              "fusion": 0.3359882449011469,
+              "lambdarank": 0.3416587036545042
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.00029698205283447583,
+              "fusion": 0.001984892961284971,
+              "lambdarank": 0.0020183919120298315
+            },
+            "oracle_ndcg_at_10": 0.5957255074888903,
+            "retrieval_gap": 0.40427449251110964,
+            "ranking_gap": 0.2540668038343861
+          },
+          "6_to_20": {
+            "requests": 11012,
+            "requests_with_labels": 178,
+            "eligible_labels": 234,
+            "retrieved_labels_at_100": 117,
+            "recall_at_100": 0.5327715355805244,
+            "recall_before_top_100": 0.5852059925093632,
+            "ndcg_at_10": {
+              "popularity": 0.024299358966813314,
+              "fusion": 0.2535159326193743,
+              "lambdarank": 0.2830109083559567
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.00039277932220239465,
+              "fusion": 0.004097878315133366,
+              "lambdarank": 0.004574640545528541
+            },
+            "oracle_ndcg_at_10": 0.5418408160708234,
+            "retrieval_gap": 0.45815918392917665,
+            "ranking_gap": 0.25882990771486664
+          },
+          "21_plus": {
+            "requests": 79615,
+            "requests_with_labels": 3696,
+            "eligible_labels": 6347,
+            "retrieved_labels_at_100": 2573,
+            "recall_at_100": 0.4822549474335188,
+            "recall_before_top_100": 0.5331867784992785,
+            "ndcg_at_10": {
+              "popularity": 0.020192602568570972,
+              "fusion": 0.18473812563593983,
+              "lambdarank": 0.2036229202833632
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.000937409521992568,
+              "fusion": 0.008576174242924494,
+              "lambdarank": 0.009452870858095966
+            },
+            "oracle_ndcg_at_10": 0.5026340396662466,
+            "retrieval_gap": 0.49736596033375335,
+            "ranking_gap": 0.2990111193828835
+          }
+        },
+        "eligible_graph_neighbors": {
+          "0_to_5": {
+            "requests": 29587,
+            "requests_with_labels": 541,
+            "eligible_labels": 839,
+            "retrieved_labels_at_100": 338,
+            "recall_at_100": 0.45557095912918466,
+            "recall_before_top_100": 0.518443212158554,
+            "ndcg_at_10": {
+              "popularity": 0.011309663245645684,
+              "fusion": 0.20734097101461682,
+              "lambdarank": 0.2343749412197662
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.00020679784418475394,
+              "fusion": 0.0037912416033699836,
+              "lambdarank": 0.004285559306448559
+            },
+            "oracle_ndcg_at_10": 0.4695971564423182,
+            "retrieval_gap": 0.5304028435576819,
+            "ranking_gap": 0.235222215222552
+          },
+          "6_to_20": {
+            "requests": 28424,
+            "requests_with_labels": 1356,
+            "eligible_labels": 2173,
+            "retrieved_labels_at_100": 920,
+            "recall_at_100": 0.49600131104555883,
+            "recall_before_top_100": 0.5422402490986562,
+            "ndcg_at_10": {
+              "popularity": 0.013795084440155071,
+              "fusion": 0.19529743808624903,
+              "lambdarank": 0.2131085321990104
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0006581105580090866,
+              "fusion": 0.009316891572085338,
+              "lambdarank": 0.01016659054537919
+            },
+            "oracle_ndcg_at_10": 0.5124807978209579,
+            "retrieval_gap": 0.48751920217904215,
+            "ranking_gap": 0.29937226562194746
+          },
+          "21_plus": {
+            "requests": 36340,
+            "requests_with_labels": 1999,
+            "eligible_labels": 3598,
+            "retrieved_labels_at_100": 1447,
+            "recall_at_100": 0.4857625241192024,
+            "recall_before_top_100": 0.5367197487632706,
+            "ndcg_at_10": {
+              "popularity": 0.027633038437990035,
+              "fusion": 0.1792470727266864,
+              "lambdarank": 0.1974540938836009
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.001520045234935115,
+              "fusion": 0.00986006875015537,
+              "lambdarank": 0.010861605219408866
+            },
+            "oracle_ndcg_at_10": 0.5094112123818393,
+            "retrieval_gap": 0.49058878761816066,
+            "ranking_gap": 0.31195711849823843
+          }
+        },
+        "target_views_before_cutoff": {
+          "none_viewed": {
+            "requests": 1900,
+            "requests_with_labels": 1900,
+            "eligible_labels": 3197,
+            "retrieved_labels_at_100": 473,
+            "recall_at_100": 0.1605271512113617,
+            "recall_before_top_100": 0.2100827067669173,
+            "ndcg_at_10": {
+              "popularity": 0.019307546054479423,
+              "fusion": 0.010744072802888173,
+              "lambdarank": 0.022785402134208852
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.019307546054479423,
+              "fusion": 0.010744072802888173,
+              "lambdarank": 0.022785402134208852
+            },
+            "oracle_ndcg_at_10": 0.1710078581487818,
+            "retrieval_gap": 0.8289921418512182,
+            "ranking_gap": 0.14822245601457296
+          },
+          "some_viewed": {
+            "requests": 567,
+            "requests_with_labels": 567,
+            "eligible_labels": 1755,
+            "retrieved_labels_at_100": 735,
+            "recall_at_100": 0.4842669578119313,
+            "recall_before_top_100": 0.5326299655664735,
+            "ndcg_at_10": {
+              "popularity": 0.011409734631963165,
+              "fusion": 0.16014564331148465,
+              "lambdarank": 0.19324481487490802
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.011409734631963165,
+              "fusion": 0.16014564331148465,
+              "lambdarank": 0.19324481487490802
+            },
+            "oracle_ndcg_at_10": 0.5851163304344955,
+            "retrieval_gap": 0.4148836695655045,
+            "ranking_gap": 0.3918715155595875
+          },
+          "all_viewed": {
+            "requests": 1429,
+            "requests_with_labels": 1429,
+            "eligible_labels": 1658,
+            "retrieved_labels_at_100": 1497,
+            "recall_at_100": 0.917074877536739,
+            "recall_before_top_100": 0.9709587123862841,
+            "ndcg_at_10": {
+              "popularity": 0.025828865720400745,
+              "fusion": 0.4367343398610274,
+              "lambdarank": 0.46019641178866344
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.025828865720400745,
+              "fusion": 0.4367343398610274,
+              "lambdarank": 0.46019641178866344
+            },
+            "oracle_ndcg_at_10": 0.9171540568178905,
+            "retrieval_gap": 0.08284594318210954,
+            "ranking_gap": 0.4569576450292269
+          }
+        }
+      },
+      "target_pairs": {
+        "viewed": {
+          "labels": 2367,
+          "before_top_100": 2253,
+          "at_100": 2144,
+          "micro_recall_at_100": 0.9057879171947613
+        },
+        "unviewed": {
+          "labels": 4243,
+          "before_top_100": 789,
+          "at_100": 561,
+          "micro_recall_at_100": 0.13221777044543956
+        }
+      }
+    },
+    {
+      "cutoff_days": -2,
+      "runtime_seconds": 206.4,
+      "cohort": {
+        "requests": 96031,
+        "users": 20000,
+        "requests_per_user": 4.80155,
+        "requests_per_user_p10_p50_p90": [
+          1,
+          2,
+          11
+        ],
+        "median_anchor_age_hours": 2.8430555555555554,
+        "requests_without_region": 1027
+      },
+      "metrics": {
+        "requests": 96031,
+        "requests_with_labels": 3701,
+        "eligible_labels": 8291,
+        "retrieved_labels_at_100": 3452,
+        "recall_at_100": 0.5135224715512082,
+        "recall_before_top_100": 0.5514742236448145,
+        "ndcg_at_10": {
+          "popularity": 0.017651892471610288,
+          "fusion": 0.19931616019864487,
+          "lambdarank": 0.24427569255367623
+        },
+        "ndcg_at_10_all_requests": {
+          "popularity": 0.0006802975501393266,
+          "fusion": 0.007681572709803966,
+          "lambdarank": 0.009414296822288176
+        },
+        "oracle_ndcg_at_10": 0.5448726997573843,
+        "retrieval_gap": 0.4551273002426156,
+        "ranking_gap": 0.30059700720370813
+      },
+      "slices": {
+        "user_history_items": {
+          "0_to_5": {
+            "requests": 3730,
+            "requests_with_labels": 29,
+            "eligible_labels": 41,
+            "retrieved_labels_at_100": 19,
+            "recall_at_100": 0.4252873563218391,
+            "recall_before_top_100": 0.4252873563218391,
+            "ndcg_at_10": {
+              "popularity": 0.0,
+              "fusion": 0.203250677700535,
+              "lambdarank": 0.22317420318700074
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0,
+              "fusion": 0.0015802331510229263,
+              "lambdarank": 0.0017351345556093892
+            },
+            "oracle_ndcg_at_10": 0.43231156316905667,
+            "retrieval_gap": 0.5676884368309433,
+            "ranking_gap": 0.20913735998205596
+          },
+          "6_to_20": {
+            "requests": 11496,
+            "requests_with_labels": 195,
+            "eligible_labels": 402,
+            "retrieved_labels_at_100": 171,
+            "recall_at_100": 0.5000677100677101,
+            "recall_before_top_100": 0.5449395049395049,
+            "ndcg_at_10": {
+              "popularity": 0.05875981575575809,
+              "fusion": 0.20046674159071395,
+              "lambdarank": 0.23813316797607723
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0009967087745627024,
+              "fusion": 0.003400401410072131,
+              "lambdarank": 0.004039315218800892
+            },
+            "oracle_ndcg_at_10": 0.5303873236118856,
+            "retrieval_gap": 0.4696126763881144,
+            "ranking_gap": 0.2922541556358085
+          },
+          "21_plus": {
+            "requests": 80805,
+            "requests_with_labels": 3477,
+            "eligible_labels": 7848,
+            "retrieved_labels_at_100": 3262,
+            "recall_at_100": 0.5150129796993054,
+            "recall_before_top_100": 0.5528931736879269,
+            "ndcg_at_10": {
+              "popularity": 0.01549366982026369,
+              "fusion": 0.1992188164025539,
+              "lambdarank": 0.24479618018216787
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0006666851056872329,
+              "fusion": 0.008572289148340819,
+              "lambdarank": 0.010533461029557548
+            },
+            "oracle_ndcg_at_10": 0.5466238994437329,
+            "retrieval_gap": 0.45337610055626715,
+            "ranking_gap": 0.301827719261565
+          }
+        },
+        "eligible_graph_neighbors": {
+          "0_to_5": {
+            "requests": 30599,
+            "requests_with_labels": 500,
+            "eligible_labels": 818,
+            "retrieved_labels_at_100": 363,
+            "recall_at_100": 0.5323347338935575,
+            "recall_before_top_100": 0.5467347338935574,
+            "ndcg_at_10": {
+              "popularity": 0.019064395674317024,
+              "fusion": 0.1981455956152136,
+              "lambdarank": 0.24358620368108633
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.00031151991362980854,
+              "fusion": 0.0032377789407368475,
+              "lambdarank": 0.003980296801874021
+            },
+            "oracle_ndcg_at_10": 0.5494860106841193,
+            "retrieval_gap": 0.4505139893158807,
+            "ranking_gap": 0.30589980700303293
+          },
+          "6_to_20": {
+            "requests": 29021,
+            "requests_with_labels": 1227,
+            "eligible_labels": 2577,
+            "retrieved_labels_at_100": 1051,
+            "recall_at_100": 0.5231816066073565,
+            "recall_before_top_100": 0.5422688863356483,
+            "ndcg_at_10": {
+              "popularity": 0.011770439098112971,
+              "fusion": 0.20581391620897715,
+              "lambdarank": 0.24168704157696308
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0004976509690701429,
+              "fusion": 0.008701756493174425,
+              "lambdarank": 0.010218462493192299
+            },
+            "oracle_ndcg_at_10": 0.553970839150044,
+            "retrieval_gap": 0.446029160849956,
+            "ranking_gap": 0.312283797573081
+          },
+          "21_plus": {
+            "requests": 36411,
+            "requests_with_labels": 1974,
+            "eligible_labels": 4896,
+            "retrieved_labels_at_100": 2038,
+            "recall_at_100": 0.5027535303733619,
+            "recall_before_top_100": 0.5583965609062004,
+            "ndcg_at_10": {
+              "popularity": 0.02094991257694354,
+              "fusion": 0.19557377705124768,
+              "lambdarank": 0.24605939021564277
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0011357866421379953,
+              "fusion": 0.010602912194094172,
+              "lambdarank": 0.013339958701647272
+            },
+            "oracle_ndcg_at_10": 0.5380489548241721,
+            "retrieval_gap": 0.46195104517582786,
+            "ranking_gap": 0.2919895646085294
+          }
+        },
+        "target_views_before_cutoff": {
+          "none_viewed": {
+            "requests": 1720,
+            "requests_with_labels": 1720,
+            "eligible_labels": 2727,
+            "retrieved_labels_at_100": 442,
+            "recall_at_100": 0.1858368569415081,
+            "recall_before_top_100": 0.25927979965770664,
+            "ndcg_at_10": {
+              "popularity": 0.019424074024657127,
+              "fusion": 0.012206549982432455,
+              "lambdarank": 0.025536854743353057
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.019424074024657127,
+              "fusion": 0.012206549982432455,
+              "lambdarank": 0.025536854743353057
+            },
+            "oracle_ndcg_at_10": 0.19670888556991742,
+            "retrieval_gap": 0.8032911144300826,
+            "ranking_gap": 0.17117203082656438
+          },
+          "some_viewed": {
+            "requests": 683,
+            "requests_with_labels": 683,
+            "eligible_labels": 3984,
+            "retrieved_labels_at_100": 1484,
+            "recall_at_100": 0.4617968861956478,
+            "recall_before_top_100": 0.4824961146386575,
+            "ndcg_at_10": {
+              "popularity": 0.02326612916495718,
+              "fusion": 0.2288413858512094,
+              "lambdarank": 0.24394326401593272
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.02326612916495718,
+              "fusion": 0.2288413858512094,
+              "lambdarank": 0.24394326401593272
+            },
+            "oracle_ndcg_at_10": 0.6001550494914862,
+            "retrieval_gap": 0.39984495050851376,
+            "ranking_gap": 0.35621178547555354
+          },
+          "all_viewed": {
+            "requests": 1298,
+            "requests_with_labels": 1298,
+            "eligible_labels": 1580,
+            "retrieved_labels_at_100": 1526,
+            "recall_at_100": 0.9749614791987673,
+            "recall_before_top_100": 0.9749614791987673,
+            "ndcg_at_10": {
+              "popularity": 0.012349368640488185,
+              "fusion": 0.4317220157080314,
+              "lambdarank": 0.5343048525883717
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.012349368640488185,
+              "fusion": 0.4317220157080314,
+              "lambdarank": 0.5343048525883717
+            },
+            "oracle_ndcg_at_10": 0.9771407394600437,
+            "retrieval_gap": 0.022859260539956502,
+            "ranking_gap": 0.44283588687167186
+          }
+        }
+      },
+      "target_pairs": {
+        "viewed": {
+          "labels": 2983,
+          "before_top_100": 2831,
+          "at_100": 2818,
+          "micro_recall_at_100": 0.9446865571572243
+        },
+        "unviewed": {
+          "labels": 5308,
+          "before_top_100": 876,
+          "at_100": 634,
+          "micro_recall_at_100": 0.11944235116804823
+        }
+      }
+    },
+    {
+      "cutoff_days": -1,
+      "runtime_seconds": 202.2,
+      "cohort": {
+        "requests": 90598,
+        "users": 20000,
+        "requests_per_user": 4.5299,
+        "requests_per_user_p10_p50_p90": [
+          1,
+          2,
+          10
+        ],
+        "median_anchor_age_hours": 2.825,
+        "requests_without_region": 828
+      },
+      "metrics": {
+        "requests": 90598,
+        "requests_with_labels": 3980,
+        "eligible_labels": 9708,
+        "retrieved_labels_at_100": 3607,
+        "recall_at_100": 0.5046264778742959,
+        "recall_before_top_100": 0.5408757225282286,
+        "ndcg_at_10": {
+          "popularity": 0.010773969250252736,
+          "fusion": 0.21891808371050306,
+          "lambdarank": 0.2686516178487901
+        },
+        "ndcg_at_10_all_requests": {
+          "popularity": 0.00047330402013295983,
+          "fusion": 0.009617143570142853,
+          "lambdarank": 0.011801954116406372
+        },
+        "oracle_ndcg_at_10": 0.5376718849670333,
+        "retrieval_gap": 0.4623281150329666,
+        "ranking_gap": 0.26902026711824323
+      },
+      "slices": {
+        "user_history_items": {
+          "0_to_5": {
+            "requests": 3425,
+            "requests_with_labels": 10,
+            "eligible_labels": 16,
+            "retrieved_labels_at_100": 3,
+            "recall_at_100": 0.15,
+            "recall_before_top_100": 0.4,
+            "ndcg_at_10": {
+              "popularity": 0.0,
+              "fusion": 0.0,
+              "lambdarank": 0.024630238874073
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0,
+              "fusion": 0.0,
+              "lambdarank": 7.191310620167299e-05
+            },
+            "oracle_ndcg_at_10": 0.1636682438732832,
+            "retrieval_gap": 0.8363317561267168,
+            "ranking_gap": 0.13903800499921018
+          },
+          "6_to_20": {
+            "requests": 10387,
+            "requests_with_labels": 192,
+            "eligible_labels": 258,
+            "retrieved_labels_at_100": 145,
+            "recall_at_100": 0.6302083333333334,
+            "recall_before_top_100": 0.6369047619047619,
+            "ndcg_at_10": {
+              "popularity": 0.05055071180255108,
+              "fusion": 0.33959304950130065,
+              "lambdarank": 0.40915988345710924
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0009344119251073271,
+              "fusion": 0.006277256715533814,
+              "lambdarank": 0.007563174893979491
+            },
+            "oracle_ndcg_at_10": 0.6389098418388862,
+            "retrieval_gap": 0.36109015816111384,
+            "ranking_gap": 0.2297499583817769
+          },
+          "21_plus": {
+            "requests": 76786,
+            "requests_with_labels": 3778,
+            "eligible_labels": 9434,
+            "retrieved_labels_at_100": 3459,
+            "recall_at_100": 0.4991830021015611,
+            "recall_before_top_100": 0.5363683592844455,
+            "ndcg_at_10": {
+              "popularity": 0.008781011368426704,
+              "fusion": 0.21336477174789636,
+              "lambdarank": 0.2621568128707461
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0004320404884994151,
+              "fusion": 0.010497904665740533,
+              "lambdarank": 0.012898554932223047
+            },
+            "oracle_ndcg_at_10": 0.5335168687392784,
+            "retrieval_gap": 0.46648313126072155,
+            "ranking_gap": 0.2713600558685323
+          }
+        },
+        "eligible_graph_neighbors": {
+          "0_to_5": {
+            "requests": 28348,
+            "requests_with_labels": 568,
+            "eligible_labels": 1004,
+            "retrieved_labels_at_100": 432,
+            "recall_at_100": 0.48010950805845165,
+            "recall_before_top_100": 0.5075100222547405,
+            "ndcg_at_10": {
+              "popularity": 0.0106611197343958,
+              "fusion": 0.23724749381300195,
+              "lambdarank": 0.28160415668122263
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.00021361351803078925,
+              "fusion": 0.004753653749322178,
+              "lambdarank": 0.005642414314764161
+            },
+            "oracle_ndcg_at_10": 0.49972850319223827,
+            "retrieval_gap": 0.5002714968077617,
+            "ranking_gap": 0.21812434651101567
+          },
+          "6_to_20": {
+            "requests": 27602,
+            "requests_with_labels": 1424,
+            "eligible_labels": 2862,
+            "retrieved_labels_at_100": 1220,
+            "recall_at_100": 0.5289933939692774,
+            "recall_before_top_100": 0.5617383292774148,
+            "ndcg_at_10": {
+              "popularity": 0.011098923656123718,
+              "fusion": 0.228388556458569,
+              "lambdarank": 0.28547321444953744
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0005725986264154835,
+              "fusion": 0.011782671704840311,
+              "lambdarank": 0.014727695724083084
+            },
+            "oracle_ndcg_at_10": 0.5553965962139584,
+            "retrieval_gap": 0.4446034037860415,
+            "ranking_gap": 0.26992338176442104
+          },
+          "21_plus": {
+            "requests": 34648,
+            "requests_with_labels": 1988,
+            "eligible_labels": 5842,
+            "retrieved_labels_at_100": 1955,
+            "recall_at_100": 0.4941773583250736,
+            "recall_before_top_100": 0.5354649407095663,
+            "ndcg_at_10": {
+              "popularity": 0.010573447847358607,
+              "fusion": 0.20689743072686864,
+              "lambdarank": 0.2529016200538777
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.0006066732371435266,
+              "fusion": 0.01187116405809902,
+              "lambdarank": 0.014510748691615932
+            },
+            "oracle_ndcg_at_10": 0.5358166797519741,
+            "retrieval_gap": 0.4641833202480259,
+            "ranking_gap": 0.28291505969809644
+          }
+        },
+        "target_views_before_cutoff": {
+          "none_viewed": {
+            "requests": 1689,
+            "requests_with_labels": 1689,
+            "eligible_labels": 2691,
+            "retrieved_labels_at_100": 344,
+            "recall_at_100": 0.15561476218669823,
+            "recall_before_top_100": 0.19099777270292367,
+            "ndcg_at_10": {
+              "popularity": 0.008073819625019693,
+              "fusion": 0.0110776472148932,
+              "lambdarank": 0.023073061208834948
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.008073819625019693,
+              "fusion": 0.0110776472148932,
+              "lambdarank": 0.023073061208834948
+            },
+            "oracle_ndcg_at_10": 0.16132031152118698,
+            "retrieval_gap": 0.838679688478813,
+            "ranking_gap": 0.13824725031235202
+          },
+          "some_viewed": {
+            "requests": 840,
+            "requests_with_labels": 840,
+            "eligible_labels": 5141,
+            "retrieved_labels_at_100": 1524,
+            "recall_at_100": 0.4368016451663068,
+            "recall_before_top_100": 0.49693270345291024,
+            "ndcg_at_10": {
+              "popularity": 0.003159349868038848,
+              "fusion": 0.1834183293783952,
+              "lambdarank": 0.20508923179600022
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.003159349868038848,
+              "fusion": 0.1834183293783952,
+              "lambdarank": 0.20508923179600022
+            },
+            "oracle_ndcg_at_10": 0.57250605097587,
+            "retrieval_gap": 0.4274939490241299,
+            "ranking_gap": 0.3674168191798699
+          },
+          "all_viewed": {
+            "requests": 1451,
+            "requests_with_labels": 1451,
+            "eligible_labels": 1876,
+            "retrieved_labels_at_100": 1739,
+            "recall_at_100": 0.9501493223064552,
+            "recall_before_top_100": 0.9735814380886744,
+            "ndcg_at_10": {
+              "popularity": 0.018325198056647146,
+              "fusion": 0.48140071009234703,
+              "lambdarank": 0.5913081212596982
+            },
+            "ndcg_at_10_all_requests": {
+              "popularity": 0.018325198056647146,
+              "fusion": 0.48140071009234703,
+              "lambdarank": 0.5913081212596982
+            },
+            "oracle_ndcg_at_10": 0.9555885687041883,
+            "retrieval_gap": 0.044411431295811744,
+            "ranking_gap": 0.36428044744449
+          }
+        }
+      },
+      "target_pairs": {
+        "viewed": {
+          "labels": 3479,
+          "before_top_100": 3280,
+          "at_100": 3129,
+          "micro_recall_at_100": 0.8993963782696177
+        },
+        "unviewed": {
+          "labels": 6229,
+          "before_top_100": 695,
+          "at_100": 478,
+          "micro_recall_at_100": 0.07673783913950875
+        }
+      }
+    }
+  ]
+}

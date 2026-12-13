@@ -1,0 +1,4 @@
+duckdb==2.0.1
+lightgbm==4.7.0
+numpy>=2.2,<3
+streamlit==1.59.0
